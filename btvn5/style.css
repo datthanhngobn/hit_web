@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+header {
+    display: flex;
+    background-color: rgb(13, 71, 161);
+    color: rgb(220, 226, 231);
+    height: 100px;
+    justify-content: center;
+}
+
+header > h1 {
+    padding-top: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    border: 0.1px solid grey;
+    height: 50px;
+}
+
+.navigation > span {
+    display: flex;
+    padding-inline: 20px;
+    height: 100%;
+    font-weight: bold;
+    display: flex;
+    margin-inline: 20px;
+    transition: 0.3s ease;
+    align-items: center;
+}
+
+.dropdown {
+    height: 100%;
+}
+
+.dropdown .button{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-weight: bold;
+    position: relative;
+    padding: 20px;
+}
+
+.dropdown a {
+    margin-top: 10px;
+    display: block;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+    transition: 0.3s ease;
+}
+
+.dropdown .content {
+    display: none;
+    background-color: rgb(255, 255, 255);
+    padding-inline: 20px;
+    position: absolute;
+    transition: 0.3s ease;
+}
+
+.dropdown:hover .content {
+    border-end-end-radius: 10px;
+    border-bottom-left-radius: 10px;
+    width: 120px;
+    display: block;
+    flex-direction: column;
+}
+
+.dropdown:hover .button {
+    color: rgb(2, 40, 63);
+    background-color: rgb(190, 199, 252);
+}
+
+.dropdown:hover a:hover {
+    color: rgb(111, 192, 238);
+    transform: translate(5px,0);
+}
+
+.navigation > span:hover {
+    color: rgb(2, 40, 63);
+    background-color: rgb(190, 199, 252);
+}
+
+.layout {
+    display: flex;
+    margin-top: 30px;
+    flex-direction: row;
+    justify-content: center;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    background-color: rgb(255, 255, 255);
+    border: 0.1px solid grey;
+    border-radius: 20px;
+    width: 250px;
+    height: fit-content;
+    padding-bottom: 20px;
+}
+
+aside > * {
+    margin-right: 50px;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 20px;
+}
+
+.category > h3 {
+    color: rgb(66, 116, 217);
+}
+
+.category > p {
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.category > p:hover {
+    color: rgb(111, 192, 238);
+    transform: translate(5px,0);
+}
+
+div > p {
+    margin-left: 20px;
+}
+
+.layout > main {
+    margin-left: 30px;
+    margin-right: 20px;
+}
+
+.FE_dev {
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+    background-color: rgb(41, 54, 129);
+    height: 500px;
+    color: white;
+    border-radius: 20px;
+}
+
+.description {
+    margin-top: 50px;
+    width: 40%;
+}
+
+.description > h1 {
+    font-size: 48px;
+}
+
+.description > * {
+    margin-left: 30px;
+}
+
+.feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 500px;
+    grid-row-gap: 20px;
+    margin-left: 30px;
+    margin-top: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
+
+.card > .icon {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    align-self: center;
+}
+
+.card {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 20px;
+    background-color: rgb(208, 231, 230);
+    font-size: 14px;
+
+    transition: 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+
+}
+
+.descrip > *{
+    margin-left: 20px;
+    margin-top: 20px;
+}
